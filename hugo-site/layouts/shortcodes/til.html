@@ -1,5 +1,5 @@
 {{ range site.Data.til.til }}
-<p><h4>{{ .title }}</h4> - {{ .date }}</p>
+<p><b>{{ .title }}</b> - {{ .date }}</p>
 <div>{{ .content | markdownify }}</div>
 <hr>
 {{ end }}
