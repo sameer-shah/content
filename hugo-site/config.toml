@@ -7,7 +7,7 @@ languageCode = "en-us"
 
 [params]
   author = "Sameer Shah"
-  description = "Data Scientist, Sports Enthusiast, Photographer"
+  description = "AI & ML Leader, Sports Enthusiast, Photographer"
   ShowShareButtons = false
   ShowReadingTime = false
   ShowBreadCrumbs = true
@@ -16,7 +16,7 @@ languageCode = "en-us"
 [params.profileMode]
   enabled = true
   title = "Sameer Shah"
-  subtitle = "Data Scientist | Sports Enthusiast | Photographer"
+  subtitle = "AI & ML Leader | Sports Enthusiast | Photographer"
   imageUrl = "images/profile_pic.JPG"
   imageTitle = "Sameer Shah"
   imageWidth = 320
@@ -55,7 +55,12 @@ languageCode = "en-us"
     url = "quotes/"
     weight = 5
   [[menu.main]]
+    identifier = "publications"
+    name = "Publications"
+    url = "publications/"
+    weight = 6
+  [[menu.main]]
     identifier = "home"
     name = "Home"
     url = "https://sameer-shah.github.io/"
-    weight = 6
+    weight = 7
