@@ -1,0 +1,23 @@
+/* PaperMod picks up any CSS in assets/css/extended/. */
+
+/* Theme toggle: pin it to the top-right corner of the window instead of beside the site title,
+   matching the landing page (sameer-shah.github.io). */
+.header {
+    position: relative;
+}
+
+.logo-switches {
+    position: absolute;
+    top: 0;
+    right: var(--gap);
+    height: var(--header-height);
+    margin: 0;
+}
+
+/* Once the nav fills the window, keep the menu clear of the toggle. */
+/* 1152px = nav width 1024px + 2 × 24px gap + room for the toggle. */
+@media (max-width: 1152px) {
+    .nav {
+        padding-inline-end: 40px;
+    }
+}
