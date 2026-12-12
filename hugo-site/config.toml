@@ -22,53 +22,40 @@ languageCode = "en-us"
   imageWidth = 320
   imageHeight = 320
 
-[[params.socialIcons]]
-    name = "LinkedIn"
-    url = "https://www.linkedin.com/in/sameershah141/"
-[[params.socialIcons]]
-    name = "Instagram"
-    url = "https://www.instagram.com/pixels.by.sameer.shah/"
-[[params.socialIcons]]
-    name = "Email"
-    url = "mailto:sameerbipinshah@gmail.com"
-
 [markup]
   [markup.goldmark.renderer]
     unsafe = true
 
+# Content pages only. About and Contact live on the landing page (sameer-shah.github.io repo),
+# reached through the "Home" entry.
 [menu]
-  [[menu.main]]
-    identifier = "about"
-    name = "About"
-    url = "about/"
-    weight = 1
   [[menu.main]]
     identifier = "ds"
     name = "DS, ML & AI"
     url = "ds/"
-    weight = 2
+    weight = 1
   [[menu.main]]
     identifier = "sports"
     name = "Sports"
     url = "sports/"
-    weight = 3
+    weight = 2
   [[menu.main]]
     identifier = "photography"
     name = "Photography"
     url = "photography/"
-    weight = 4
+    weight = 3
   [[menu.main]]
     identifier = "til"
     name = "TIL"
     url = "til/"
-    weight = 5
+    weight = 4
   [[menu.main]]
     identifier = "quotes"
     name = "Quotes"
     url = "quotes/"
-    weight = 6
+    weight = 5
   [[menu.main]]
-    identifier = "contact"
-    name = "Contact"
-    url = "contact/"
-    weight = 7
+    identifier = "home"
+    name = "Home"
+    url = "https://sameer-shah.github.io/"
+    weight = 6

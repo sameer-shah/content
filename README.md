@@ -1,6 +1,7 @@
 # content
 
-Content site for Sameer Shah — about, DS/ML/AI, sports, photography, TIL, quotes, contact.
+Content site for Sameer Shah — DS/ML/AI, sports, photography, TIL and quotes. About and Contact
+are on the landing page, not here.
 
 Built with [Hugo](https://gohugo.io/) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod)
 theme (a git submodule), and published on GitHub Pages at
@@ -28,6 +29,6 @@ hugo server --source hugo-site     # preview at http://localhost:1313/content/
 ```
 
 - The site is served from the `/content/` subpath, so links and image paths in `config.toml` and
-  content must **not** start with `/` (use `about/`, `images/x.png`, or `relURL`/`absURL`).
+  content must **not** start with `/` (use `ds/`, `images/x.png`, or `relURL`/`absURL`).
 - Pushing to `main` builds and deploys — it is a production deploy. Work on a branch.
 - Settings → Pages → Source must be **GitHub Actions**.

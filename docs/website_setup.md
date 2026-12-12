@@ -11,8 +11,9 @@ repo** and publishes itself.
 - **`sameer-shah.github.io`** (the **skeleton repo**) is the *user site*. It's served at the
   root, `https://sameer-shah.github.io/`, and is only a **thin skeleton**: a landing page that
   links to everything else, plus shared files like `404.html`. No real content lives there.
-  The landing page has your photo on the left with name and social links, a **Website** section
-  (links to each page of the content site) and a **Projects** section (one card per project).
+  The landing page has your photo on the left with your name, an **About** section, a
+  **Content** section (links to each page of the content site), a **Projects** section (one card
+  per project) and a **Contact** section. About and Contact live only here.
 - **`content`** (the **content repo**, renamed from `sameer-shah-website`) holds the real
   content (Hugo + PaperMod) and is served at `https://sameer-shah.github.io/content/`.
 - **Every other repo** with Pages enabled is a *project site*, served automatically at
@@ -30,7 +31,7 @@ https://sameer-shah.github.io/
 | Repo | Role | Stack | Backend |
 |---|---|---|---|
 | `sameer-shah.github.io` (skeleton repo) | Landing page, shared 404 | Plain static files in `site/`, workflow uploads only `site/` | — |
-| `content` (content repo) | Main content: about, contact, DS/ML/AI, photography, quotes, sports, TIL, links to games/apps | Hugo + PaperMod (submodule) | — |
+| `content` (content repo) | Content pages only: DS/ML/AI, sports, photography, TIL, quotes (About and Contact are on the landing page) | Hugo + PaperMod (submodule) | — |
 | Game repos (e.g. tic-tac-toe) | Browser games | Next.js static export (or any static build) | None |
 | App repos (e.g. Track It Easy) | Utility apps | Next.js static export | Firebase Auth + Firestore, called from the browser |
 
