@@ -1,0 +1,7 @@
+# Hugo build output
+hugo-site/public/
+hugo-site/resources/_gen/
+hugo-site/.hugo_build.lock
+
+# Local scratch space, never committed
+local/

@@ -1,4 +1,6 @@
-baseURL = "https://sameershah141.netlify.app/"
+baseURL = "https://sameer-shah.github.io/content/"
+# Served from the /content/ subpath: keep imageUrl and menu urls WITHOUT a leading slash,
+# or they resolve to the domain root and break.
 title = "Sameer Shah"
 theme = "PaperMod"
 languageCode = "en-us"
@@ -15,7 +17,7 @@ languageCode = "en-us"
   enabled = true
   title = "Sameer Shah"
   subtitle = "Data Scientist | Sports Enthusiast | Photographer"
-  imageUrl = "/images/profile_pic.JPG"
+  imageUrl = "images/profile_pic.JPG"
   imageTitle = "Sameer Shah"
   imageWidth = 320
   imageHeight = 320
@@ -38,35 +40,35 @@ languageCode = "en-us"
   [[menu.main]]
     identifier = "about"
     name = "About"
-    url = "/about/"
+    url = "about/"
     weight = 1
   [[menu.main]]
     identifier = "ds"
     name = "DS, ML & AI"
-    url = "/ds/"
+    url = "ds/"
     weight = 2
   [[menu.main]]
     identifier = "sports"
     name = "Sports"
-    url = "/sports/"
+    url = "sports/"
     weight = 3
   [[menu.main]]
     identifier = "photography"
     name = "Photography"
-    url = "/photography/"
+    url = "photography/"
     weight = 4
   [[menu.main]]
     identifier = "til"
     name = "TIL"
-    url = "/til/"
+    url = "til/"
     weight = 5
   [[menu.main]]
     identifier = "quotes"
     name = "Quotes"
-    url = "/quotes/"
+    url = "quotes/"
     weight = 6
   [[menu.main]]
     identifier = "contact"
     name = "Contact"
-    url = "/contact/"
+    url = "contact/"
     weight = 7
