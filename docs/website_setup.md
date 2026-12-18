@@ -31,7 +31,7 @@ https://sameer-shah.github.io/
 | Repo | Role | Stack | Backend |
 |---|---|---|---|
 | `sameer-shah.github.io` (skeleton repo) | Landing page, shared 404 | Plain static files in `site/`, workflow uploads only `site/` | — |
-| `content` (content repo) | Content pages only: DS/ML/AI, sports, photography, TIL, quotes (About and Contact are on the landing page) | Hugo + PaperMod (submodule) | — |
+| `content` (content repo) | Content pages only: DS/ML/AI, sports, photography, Today I Learned, quotes (About and Contact are on the landing page) | Hugo + PaperMod (submodule) | — |
 | Game repos (e.g. tic-tac-toe) | Browser games | Next.js static export (or any static build) | None |
 | App repos (e.g. Track It Easy) | Utility apps | Next.js static export | Firebase Auth + Firestore, called from the browser |
 

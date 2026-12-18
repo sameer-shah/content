@@ -1,6 +1,6 @@
 # content
 
-Content site for Sameer Shah — DS/ML/AI, sports, photography, TIL and quotes. About and Contact
+Content site for Sameer Shah — DS/ML/AI, sports, photography, Today I Learned and quotes. About and Contact
 are on the landing page, not here.
 
 Built with [Hugo](https://gohugo.io/) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod)
@@ -15,7 +15,7 @@ how the repos fit together.
 |---|---|
 | `hugo-site/config.toml` | Site config: `baseURL`, profile, social links, menu |
 | `hugo-site/content/` | One Markdown file per page |
-| `hugo-site/data/` | `quotes.yaml`, `til.yaml` — data for the quotes and TIL pages |
+| `hugo-site/data/` | `quotes.yaml`, `til.yaml` — data for the quotes and Today I Learned pages |
 | `hugo-site/layouts/shortcodes/` | `quote`, `quotes`, `til` shortcodes |
 | `hugo-site/static/images/` | Profile photo |
 | `.github/workflows/pages.yml` | Builds with Hugo extended 0.146.0 and deploys `hugo-site/public` |

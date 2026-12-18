@@ -1,0 +1,3 @@
+# Breadcrumb root: the content site's home is "Content"; "Home" is the main site (house icon).
+- id: home
+  translation: "Content"

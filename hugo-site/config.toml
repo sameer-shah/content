@@ -1,7 +1,8 @@
 baseURL = "https://sameer-shah.github.io/content/"
 # Served from the /content/ subpath: keep imageUrl and menu urls WITHOUT a leading slash,
 # or they resolve to the domain root and break.
-title = "Sameer Shah"
+# Shown as the top-left label and the home page's tab title; the house icon goes to the main site.
+title = "Content"
 theme = "PaperMod"
 languageCode = "en-us"
 
@@ -12,6 +13,8 @@ languageCode = "en-us"
   ShowReadingTime = false
   ShowBreadCrumbs = true
   ShowPostNavLinks = true
+  # No "Sameer Shah" byline under page titles
+  hideMeta = true
 
 [params.profileMode]
   enabled = true
@@ -35,27 +38,27 @@ languageCode = "en-us"
     url = "ds/"
     weight = 1
   [[menu.main]]
-    identifier = "sports"
-    name = "Sports"
-    url = "sports/"
-    weight = 2
-  [[menu.main]]
-    identifier = "photography"
-    name = "Photography"
-    url = "photography/"
-    weight = 3
-  [[menu.main]]
     identifier = "til"
-    name = "TIL"
+    name = "Today I Learned"
     url = "til/"
-    weight = 4
-  [[menu.main]]
-    identifier = "quotes"
-    name = "Quotes"
-    url = "quotes/"
-    weight = 5
+    weight = 2
   [[menu.main]]
     identifier = "publications"
     name = "Publications"
     url = "publications/"
+    weight = 3
+  [[menu.main]]
+    identifier = "sports"
+    name = "Sports"
+    url = "sports/"
+    weight = 4
+  [[menu.main]]
+    identifier = "photography"
+    name = "Photography"
+    url = "photography/"
+    weight = 5
+  [[menu.main]]
+    identifier = "quotes"
+    name = "Quotes"
+    url = "quotes/"
     weight = 6
