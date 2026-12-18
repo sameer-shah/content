@@ -14,10 +14,26 @@
     margin: 0;
 }
 
+/* Home icon beside the theme toggle, styled like it. */
+.logo-switches {
+    gap: 4px;
+}
+
+#home-link {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    font-size: inherit;
+}
+
+#home-link svg {
+    height: 18px;
+}
+
 /* Once the nav fills the window, keep the menu clear of the toggle. */
 /* 1152px = nav width 1024px + 2 × 24px gap + room for the toggle. */
 @media (max-width: 1152px) {
     .nav {
-        padding-inline-end: 40px;
+        padding-inline-end: 72px;
     }
 }

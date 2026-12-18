@@ -27,7 +27,7 @@ languageCode = "en-us"
     unsafe = true
 
 # Content pages only. About and Contact live on the landing page (sameer-shah.github.io repo),
-# reached through the "Home" entry.
+# reached through the home icon beside the theme toggle (layouts/partials/header.html).
 [menu]
   [[menu.main]]
     identifier = "ds"
@@ -59,8 +59,3 @@ languageCode = "en-us"
     name = "Publications"
     url = "publications/"
     weight = 6
-  [[menu.main]]
-    identifier = "home"
-    name = "Home"
-    url = "https://sameer-shah.github.io/"
-    weight = 7
