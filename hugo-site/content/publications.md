@@ -31,11 +31,13 @@ The patent describes an iterative, tiered system that recommends which stores to
 [View on Google Patents](https://patents.google.com/patent/US11113652B2/en) ·
 [Download PDF](https://patentimages.storage.googleapis.com/fd/c7/14/2b25c3f4882177/US20200090101A1.pdf)
 
+{{< pdf src="https://patentimages.storage.googleapis.com/fd/c7/14/2b25c3f4882177/US20200090101A1.pdf" title="Published application, US 2020/0090101 A1" >}}
+
 ## Academic projects
 
 ### The Möbius Transformations
 
-**MS final-year project in Mathematics**, Indian Institute of Science (IISc), Bangalore, 2015.
+**Undergraduate final-year project in Mathematics**, Indian Institute of Science (IISc), Bangalore, 2015.
 Supervised by Prof. Kaushal Verma.
 
 Möbius transformations are maps of the form *g(z) = (az + b) / (cz + d)* on the extended complex
@@ -55,8 +57,8 @@ detail and builds up to discrete groups:
 
 #### Synopsis
 
-{{< pdf src="docs/MS_Project_Synopsis.pdf" title="Synopsis (4 pages)" >}}
+{{< pdf src="docs/BS_Project_Synopsis.pdf" title="Synopsis (4 pages)" >}}
 
 #### Presentation slides
 
-{{< pdf src="docs/MS_Project_Presentation.pdf" title="Presentation slides" ratio="4 / 3" >}}
+{{< pdf src="docs/BS_Project_Presentation.pdf" title="Presentation slides" ratio="4 / 3" >}}
