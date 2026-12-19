@@ -30,3 +30,28 @@ The patent describes an iterative, tiered system that recommends which stores to
 
 [View on Google Patents](https://patents.google.com/patent/US11113652B2/en) ·
 [Download PDF](https://patentimages.storage.googleapis.com/fd/c7/14/2b25c3f4882177/US20200090101A1.pdf)
+
+## Academic projects
+
+### The Möbius Transformations
+
+**MS final-year project in Mathematics**, Indian Institute of Science (IISc), Bangalore, 2015.
+Supervised by Prof. Kaushal Verma.
+
+Möbius transformations are maps of the form *g(z) = (az + b) / (cz + d)* on the extended complex
+plane. They map circles to circles and form a group under composition. The project studies them in
+detail and builds up to discrete groups:
+
+1. **In higher dimensions.** Möbius transformations on ℝⁿ ∪ {∞} are defined as compositions of
+   reflections in spheres and planes. The project looks at the group they form, its topology, and
+   how the Poincaré extension gives two models of hyperbolic space (the upper half-space and the
+   unit ball).
+2. **On the complex plane.** Each transformation corresponds to a 2×2 matrix in SL₂(ℂ). The trace
+   of that matrix sorts the transformations into parabolic, elliptic and hyperbolic (loxodromic)
+   types, by their fixed points, and describes how their iterates behave.
+3. **Discrete groups.** An introduction to Fuchsian groups, the discrete subgroups of PSL₂(ℝ),
+   and the theorem that a subgroup is Fuchsian exactly when it acts properly discontinuously on
+   the upper half-plane.
+
+[Synopsis (PDF)](../docs/MS_Project_Synopsis.pdf) ·
+[Presentation slides (PDF)](../docs/MS_Project_Presentation.pdf)
