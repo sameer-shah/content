@@ -53,5 +53,10 @@ detail and builds up to discrete groups:
    and the theorem that a subgroup is Fuchsian exactly when it acts properly discontinuously on
    the upper half-plane.
 
-[Synopsis (PDF)](../docs/MS_Project_Synopsis.pdf) ·
-[Presentation slides (PDF)](../docs/MS_Project_Presentation.pdf)
+#### Synopsis
+
+{{< pdf src="docs/MS_Project_Synopsis.pdf" title="Synopsis (4 pages)" >}}
+
+#### Presentation slides
+
+{{< pdf src="docs/MS_Project_Presentation.pdf" title="Presentation slides" ratio="4 / 3" >}}

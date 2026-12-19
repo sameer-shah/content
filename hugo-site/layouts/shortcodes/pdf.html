@@ -1,0 +1,14 @@
+{{- /*
+  Embed a PDF from static/ in the page, with a link to open it in full.
+  Usage: {{< pdf src="docs/file.pdf" title="Synopsis" ratio="4 / 3" >}}
+  ratio (optional) is a CSS aspect-ratio; without it the viewer is a fixed height.
+  Phone browsers often can't show a PDF inline, so the link is always there.
+*/ -}}
+{{- $src := .Get "src" | relURL -}}
+{{- $title := .Get "title" | default "PDF" -}}
+{{- $ratio := .Get "ratio" -}}
+<figure class="pdf-embed">
+  <iframe src="{{ $src }}#navpanes=0&view=FitH" title="{{ $title }}" loading="lazy"
+    {{- with $ratio }} style="aspect-ratio: {{ . | safeCSS }}; height: auto;"{{ end }}></iframe>
+  <figcaption>{{ $title }} · <a href="{{ $src }}" target="_blank" rel="noopener">Open in a new tab</a></figcaption>
+</figure>

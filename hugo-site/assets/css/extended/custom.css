@@ -37,3 +37,23 @@
         padding-inline-end: 72px;
     }
 }
+
+/* PDF viewer from the pdf shortcode (layouts/shortcodes/pdf.html). */
+.pdf-embed {
+    margin: 1.5em 0;
+}
+
+.pdf-embed iframe {
+    display: block;
+    width: 100%;
+    height: 80vh;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--code-bg);
+}
+
+.pdf-embed figcaption {
+    margin-top: 0.4em;
+    font-size: 0.9em;
+    color: var(--secondary);
+}
